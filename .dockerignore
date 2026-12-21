@@ -1,0 +1,21 @@
+# Build from the repository root context: only the backend sources and the web app are needed.
+*
+!.git
+!backend
+!backend/docker
+!backend/docker/healthcheck.sh
+!backend/docker/start.sh
+!backend/macros
+!backend/migrations
+!backend/src
+!backend/build.rs
+!backend/Cargo.lock
+!backend/Cargo.toml
+!backend/rustfmt.toml
+!backend/rust-toolchain.toml
+!web
+web/node_modules
+web/dist
+web/.vite
+web/coverage
+web/*.log

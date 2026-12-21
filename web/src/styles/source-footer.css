@@ -1,0 +1,24 @@
+.np-source-footer {
+  height: 36px;
+  line-height: 36px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--np-text-muted);
+  background-color: var(--np-bg);
+  position: relative;
+  z-index: 1001;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border-top: 1px solid var(--np-border-subtle, transparent);
+}
+
+.np-source-footer a {
+  color: var(--np-text-secondary);
+  text-decoration: underline;
+}
+
+.np-app-view > .np-shell-center,
+.np-app-view > .np-vault-shell {
+  min-height: calc(100vh - 36px);
+}

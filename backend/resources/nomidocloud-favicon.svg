@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Rounded Royal-Blue Badge -->
+  <rect x="1" y="1" width="30" height="30" rx="7" ry="7" fill="#1D4ED8"/>
+  <!-- Centered White Cloud Shield -->
+  <g transform="translate(16, 15.5) scale(0.44) translate(-32, -32)">
+    <path d="M 32 55 C 20 48 12 40 12 28 C 12 21 17 16 24 17 C 26 11 38 11 40 17 C 47 16 52 21 52 28 C 52 40 44 48 32 55 Z"
+          fill="#FFFFFF"/>
+    <!-- Badge-colored Keyhole -->
+    <circle cx="32" cy="29" r="4.5" fill="#1D4ED8"/>
+    <polygon points="30,29 34,29 35.2,40 28.8,40" fill="#1D4ED8"/>
+  </g>
+</svg>

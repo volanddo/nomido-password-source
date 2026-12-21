@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 39" width="190" height="39">
+  <defs>
+    <linearGradient id="logoShieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <!-- Mini Cloud Shield Icon (26x26 centered vertically at y=19.5, x=6..32) -->
+  <g transform="translate(19, 19.5) scale(0.50) translate(-32, -32)">
+    <path d="M 32 55 C 20 48 12 40 12 28 C 12 21 17 16 24 17 C 26 11 38 11 40 17 C 47 16 52 21 52 28 C 52 40 44 48 32 55 Z"
+          fill="url(#logoShieldGrad)" stroke="#F8FAFC" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="32" cy="29" r="4.5" fill="#0F172A"/>
+    <polygon points="30,29 34,29 35.2,40 28.8,40" fill="#0F172A"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="38" y="24.5" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#334155">Nomidocloud</text>
+  <text x="125.5" y="24.5" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#64748B">Password</text>
+</svg>
