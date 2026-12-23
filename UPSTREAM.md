@@ -277,30 +277,30 @@ Files present at tag `upstream-baseline` are upstream-owned and are edited minim
 - `backend/src/static/templates/admin/diagnostics.hbs`: pointed diagnostics sharing URL to `https://github.com/volanddo/nomido-password-source` (plan `35.backend.1`).
 - `backend/src/static/templates/admin/settings.hbs`: pointed `ADMIN_TOKEN` and backups links to `https://github.com/volanddo/nomido-password-source` (plan `35.backend.1`).
 - `extension/apps/browser/src/safari/desktop/Assets.xcassets/AppIcon.appiconset/Contents.json`: restored `"filename"` keys (`icon16.png`, `icon32.png`, `icon128.png`) for macOS Safari wrapper icons (plan `4.extension.1`).
-- `extension/libs/angular/src/scss/bwicons/fonts/bwi-font.svg`: regenerated via `npm --prefix extension run icons:build` with Nomidocloud shield glyph (`bitwarden-shield`) (plan `4.extension.1`).
-- `extension/libs/angular/src/scss/bwicons/fonts/bwi-font.ttf`: regenerated via `icons:build` with Nomidocloud shield glyph (plan `4.extension.1`).
-- `extension/libs/angular/src/scss/bwicons/fonts/bwi-font.woff`: regenerated via `icons:build` with Nomidocloud shield glyph (plan `4.extension.1`).
-- `extension/libs/angular/src/scss/bwicons/fonts/bwi-font.woff2`: regenerated via `icons:build` with Nomidocloud shield glyph (plan `4.extension.1`).
-- `extension/libs/angular/src/scss/bwicons/styles/style.scss`: regenerated via `icons:build` alongside `bwi-font` (plan `4.extension.1`).
-- `extension/libs/angular/src/scss/bwicons/styles/style.css`: regenerated via `icons:build` alongside `bwi-font` (plan `4.extension.1`).
-- `extension/libs/assets/src/svg/svgs/admin-console.ts`: populated Nomidocloud Admin Console inline `BitSvg` markup (plan `4.extension.1`).
-- `extension/libs/assets/src/svg/svgs/bitwarden-icon.ts`: populated Nomidocloud rounded-tile shield inline `BitSvg` markup (plan `4.extension.1`).
-- `extension/libs/assets/src/svg/svgs/bitwarden-logo-beta.icon.ts`: populated Nomidocloud Beta horizontal inline `BitSvg` markup (plan `4.extension.1`).
-- `extension/libs/assets/src/svg/svgs/bitwarden-logo.icon.ts`: populated Nomidocloud Password horizontal inline `BitSvg` markup (plan `4.extension.1`).
-- `extension/libs/assets/src/svg/svgs/business-unit-portal.ts`: populated Nomidocloud Business Unit Portal inline `BitSvg` markup (plan `4.extension.1`).
-- `extension/libs/assets/src/svg/svgs/extension-mock-login.ts`: populated Nomidocloud extension login card mock inline `BitSvg` markup (plan `4.extension.1`).
-- `extension/libs/assets/src/svg/svgs/import-bitwarden.icon.ts`: populated Nomidocloud import tile inline `BitSvg` markup (plan `4.extension.1`).
-- `extension/libs/assets/src/svg/svgs/password-manager.ts`: populated Nomidocloud Password Manager nav inline `BitSvg` markup (plan `4.extension.1`).
-- `extension/libs/assets/src/svg/svgs/provider-portal.ts`: populated Nomidocloud Provider Portal nav inline `BitSvg` markup (plan `4.extension.1`).
-- `extension/libs/assets/src/svg/svgs/secrets-manager-alt.ts`: populated Nomidocloud Secrets Manager lockup inline `BitSvg` markup (plan `4.extension.1`).
-- `extension/libs/assets/src/svg/svgs/secrets-manager.ts`: populated Nomidocloud Secrets Manager nav inline `BitSvg` markup (plan `4.extension.1`).
-- `extension/libs/assets/src/svg/svgs/shield.ts`: populated Nomidocloud cloud-shield inline `BitSvg` markup (plan `4.extension.1`).
-- `extension/libs/assets/src/svg/svgs/side-nav-logo-beta.ts`: populated Nomidocloud Sidebar Beta inline `BitSvg` markup (plan `4.extension.1`).
-- `extension/libs/assets/src/svg/svgs/side-nav-logo.ts`: populated Nomidocloud Sidebar inline `BitSvg` markup (plan `4.extension.1`).
-- `extension/apps/browser/src/autofill/content/components/icons/shield.ts`: populated Lit `Shield` autofill inline SVG path (plan `4.extension.1`).
-- `extension/apps/browser/src/autofill/utils/svg-icons.ts`: populated `logoIcon` and `logoLockedIcon` SVG markup (plan `4.extension.1`).
-- `extension/apps/browser/src/autofill/popup/default-password-manager/default-password-manager-illustrations.ts`: populated `DefaultPasswordIconLight` and `DefaultPasswordIconDark` inline SVG markup (plan `4.extension.1`).
-- `extension/apps/browser/src/autofill/overlay/inline-menu/pages/button/__snapshots__/autofill-inline-menu-button.spec.ts.snap`: synced snapshots for populated `Shield` autofill SVG (plan `4.extension.1`).
+- `extension/libs/angular/src/scss/bwicons/fonts/bwi-font.svg`: regenerated via `npm --prefix extension run icons:build` with Nomidocloud shield glyph (`bitwarden-shield`) (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/angular/src/scss/bwicons/fonts/bwi-font.ttf`: regenerated via `icons:build` with Nomidocloud shield glyph (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/angular/src/scss/bwicons/fonts/bwi-font.woff`: regenerated via `icons:build` with Nomidocloud shield glyph (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/angular/src/scss/bwicons/fonts/bwi-font.woff2`: regenerated via `icons:build` with Nomidocloud shield glyph (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/angular/src/scss/bwicons/styles/style.scss`: regenerated via `icons:build` alongside `bwi-font` (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/angular/src/scss/bwicons/styles/style.css`: regenerated via `icons:build` alongside `bwi-font` (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/assets/src/svg/svgs/admin-console.ts`: populated Nomidocloud Admin Console inline `BitSvg` markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/assets/src/svg/svgs/bitwarden-icon.ts`: populated Nomidocloud rounded-tile shield inline `BitSvg` markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/assets/src/svg/svgs/bitwarden-logo-beta.icon.ts`: populated Nomidocloud Beta horizontal inline `BitSvg` markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/assets/src/svg/svgs/bitwarden-logo.icon.ts`: populated Nomidocloud Password horizontal inline `BitSvg` markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/assets/src/svg/svgs/business-unit-portal.ts`: populated Nomidocloud Business Unit Portal inline `BitSvg` markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/assets/src/svg/svgs/extension-mock-login.ts`: populated Nomidocloud extension login card mock inline `BitSvg` markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/assets/src/svg/svgs/import-bitwarden.icon.ts`: populated Nomidocloud import tile inline `BitSvg` markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/assets/src/svg/svgs/password-manager.ts`: populated Nomidocloud Password Manager nav inline `BitSvg` markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/assets/src/svg/svgs/provider-portal.ts`: populated Nomidocloud Provider Portal nav inline `BitSvg` markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/assets/src/svg/svgs/secrets-manager-alt.ts`: populated Nomidocloud Secrets Manager lockup inline `BitSvg` markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/assets/src/svg/svgs/secrets-manager.ts`: populated Nomidocloud Secrets Manager nav inline `BitSvg` markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/assets/src/svg/svgs/shield.ts`: populated Nomidocloud cloud-shield inline `BitSvg` markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/assets/src/svg/svgs/side-nav-logo-beta.ts`: populated Nomidocloud Sidebar Beta inline `BitSvg` markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/libs/assets/src/svg/svgs/side-nav-logo.ts`: populated Nomidocloud Sidebar inline `BitSvg` markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/apps/browser/src/autofill/content/components/icons/shield.ts`: populated Lit `Shield` autofill inline SVG path (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/apps/browser/src/autofill/utils/svg-icons.ts`: populated `logoIcon` and `logoLockedIcon` SVG markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/apps/browser/src/autofill/popup/default-password-manager/default-password-manager-illustrations.ts`: populated `DefaultPasswordIconLight` and `DefaultPasswordIconDark` inline SVG markup (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
+- `extension/apps/browser/src/autofill/overlay/inline-menu/pages/button/__snapshots__/autofill-inline-menu-button.spec.ts.snap`: synced snapshots for populated `Shield` autofill SVG (plan `4.extension.1`); C-1 mark (plan 39.extension.1).
 - `ios/Authenticator/Application/Support/Assets.xcassets/AppIcon-Beta.appiconset/Contents.json`: restored `"filename"` key (`AppIcon-Beta.png`) (plan `6.ios.1`).
 - `ios/Authenticator/Application/Support/Assets.xcassets/AppIcon-Dev.appiconset/Contents.json`: restored `"filename"` key (`AppIcon-Dev.png`) (plan `6.ios.1`).
 - `ios/Authenticator/Application/Support/Assets.xcassets/AppIcon.appiconset/Contents.json`: restored `"filename"` key (`AppIcon.png`) (plan `6.ios.1`).
@@ -890,3 +890,6 @@ Files present at tag `upstream-baseline` are upstream-owned and are edited minim
 - `backend/docker/docker-bake.hcl`: `_default_attributes` maps the BuildKit named context `web = "../web"` (plan `29.release.1`).
 - `backend/docker/start.sh`: creates `${TMP_FOLDER:-/tmp/vw-tmp}` before `exec` for the Home read-only rootfs (plan `29.release.1`).
 - `backend/.env.template`: documented `NOMIDO_HOME_ID`, `HOME_INTERNAL_URL`, `HOME_OIDC_JWKS_URL`, `HOME_PROVISIONING_TOKEN` and `WEB_BUILD_ID` (plan `29.release.1`).
+- `android/app/src/main/res/values/ic_launcher_background.xml`: `ic_launcher_background` set to `#FFFFFFFF` per F-13 C-1 (plan `40.android.1`).
+- `android/authenticator/src/main/res/values/ic_launcher_background.xml`: `ic_launcher_background` set to `#FFFFFF` per F-13 C-1 (plan `40.android.1`).
+- `android/authenticator/src/main/res/values-night/ic_launcher_background.xml`: `ic_launcher_background` set to `#FFFFFF` per F-13 C-1 (plan `40.android.1`).

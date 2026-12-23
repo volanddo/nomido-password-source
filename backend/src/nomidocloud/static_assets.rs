@@ -101,6 +101,67 @@ mod tests {
         }
     }
 
+    fn collect_svg_palette_hexes(svg: &str) -> std::collections::BTreeSet<String> {
+        let mut hexes = std::collections::BTreeSet::new();
+        for attr in ["fill=\"#", "stop-color=\"#"] {
+            let mut rest = svg;
+            while let Some(idx) = rest.find(attr) {
+                let after = &rest[idx + attr.len()..];
+                if let Some(end) = after.find('"') {
+                    hexes.insert(format!("#{}", after[..end].to_ascii_uppercase()));
+                    rest = &after[end + 1..];
+                } else {
+                    break;
+                }
+            }
+        }
+        hexes
+    }
+
+    #[test]
+    fn nomidocloud_svg_sources_use_c1_palette() {
+        let icon = include_str!("../../resources/nomidocloud-icon.svg");
+        let favicon = include_str!("../../resources/nomidocloud-favicon.svg");
+        let logo_gray = include_str!("../../resources/nomidocloud-logo-gray.svg");
+
+        let allowed_full = ["#2454FC", "#07C5FD", "#FC3077", "#FFFFFF"];
+        for (name, svg) in [("nomidocloud-icon.svg", icon), ("nomidocloud-favicon.svg", favicon)] {
+            let hexes = collect_svg_palette_hexes(svg);
+            assert!(!hexes.is_empty(), "{name} must have palette fills");
+            for hex in &hexes {
+                assert!(
+                    allowed_full.contains(&hex.as_str()),
+                    "{name} contains unexpected fill {hex}"
+                );
+            }
+        }
+
+        let gray_hexes = collect_svg_palette_hexes(logo_gray);
+        for req_hex in ["#595959", "#939393", "#757575"] {
+            assert!(
+                gray_hexes.contains(req_hex),
+                "nomidocloud-logo-gray.svg missing R-5 grey {req_hex}"
+            );
+        }
+
+        let retired = ["#175DDC", "#2563EB", "#38BDF8", "#020F66", "#8B5CF6"];
+        let unsafe_tokens = ["<image", "<script", "<foreignobject", "href=", "<!doctype", "<!entity"];
+        for (name, svg) in [
+            ("nomidocloud-icon.svg", icon),
+            ("nomidocloud-favicon.svg", favicon),
+            ("nomidocloud-logo-gray.svg", logo_gray),
+        ] {
+            let upper = svg.to_ascii_uppercase();
+            for hex in retired {
+                assert!(!upper.contains(hex), "{name} contains retired colour {hex}");
+            }
+            let lower = svg.to_ascii_lowercase();
+            for tok in unsafe_tokens {
+                assert!(!lower.contains(tok), "{name} contains forbidden token {tok}");
+            }
+        }
+    }
+
     #[test]
     fn nomidocloud_mail_static_assets_present() {
         for key in ["logo-gray.png", "mail-github.png"] {
